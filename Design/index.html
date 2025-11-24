@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Medicare - Connected Healthcare. Anytime. Anywhere.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;family=Poppins:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Poppins', sans-serif;
+      }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2E7DFF",
+              "accent-green": "#34C759",
+              "background-light": "#F9FBFD",
+              "card-light": "#FFFFFF",
+              "text-dark": "#1E1E1E",
+              "text-soft": "#6B6B6B",
+              "border-light": "#DDE3EC",
+              "background-dark": "#0f1723",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"],
+              "heading": ["Poppins", "sans-serif"]
+            },
+            borderRadius: {
+                "DEFAULT": "1rem",
+                "lg": "1.5rem",
+                "xl": "2rem",
+                "full": "9999px"
+            },
+            boxShadow: {
+              'soft': '0 8px 24px rgba(0,0,0,0.06)',
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light text-text-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-background-light/80 backdrop-blur-sm">
+<div class="container mx-auto px-4">
+<div class="flex h-20 items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">health_and_safety</span>
+<h2 class="text-primary font-heading text-2xl font-bold">Medicare</h2>
+</div>
+<nav class="hidden items-center gap-8 text-text-dark md:flex">
+<a class="text-sm font-medium hover:text-primary" href="#">Home</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Features</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Doctors</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Pharmacy</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="hidden text-sm font-bold text-text-dark hover:text-primary sm:block" href="#">Sign In</a>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 min-w-[120px] px-6 bg-primary text-white text-sm font-bold shadow-sm transition-transform hover:scale-105">
+<span>Get Started</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- HeroSection -->
+<section class="container mx-auto px-4 py-16 sm:py-24">
+<div class="@container">
+<div class="grid grid-cols-1 items-center gap-12 @[864px]:grid-cols-2">
+<div class="flex flex-col gap-8 text-center @[864px]:text-left">
+<div class="flex flex-col gap-4">
+<h1 class="font-heading text-5xl font-bold leading-tight tracking-tighter text-text-dark @[480px]:text-6xl">Connected Healthcare. Anytime. Anywhere.</h1>
+<p class="text-lg text-text-soft">Your health deserves convenience, trust, and personalized care. Access top doctors, order medicines, and manage your health records all in one place.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-4 @[864px]:justify-start">
+<button class="flex h-12 min-w-[150px] items-center justify-center overflow-hidden rounded-full px-8 bg-primary text-white text-base font-bold shadow-lg transition-transform hover:scale-105">
+<span>Get Started</span>
+</button>
+<button class="flex h-12 min-w-[150px] items-center justify-center overflow-hidden rounded-full px-8 bg-transparent text-primary ring-2 ring-primary text-base font-bold transition-colors hover:bg-primary/10">
+<span>Download App</span>
+</button>
+</div>
+</div>
+<div class="flex h-full w-full items-center justify-center">
+<img class="w-full max-w-md rounded-lg object-cover @[864px]:max-w-none" data-alt="A female doctor in a white coat using a modern laptop, smiling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY84wHlbPYzhxjRbFO4tRaGz300Vt4YhjewI3Qr2DVJ2Ty4Hnz6Y9qzE8G8iBDzCFaF5tCPpDLl6jHaDrHZJR_6eQjpqax6xQo53RDZWSjpJdGcWA1keR3AU4lONKZ7zjpOw2s-eeefu5IELNlLxuA_0ye2GBkq250f8BIpgFPnrpZ2D4W1745299FiTwcM6mYY50RhJSvav2M0vNsHfwId9uId3GAEbO-fGbl1tF7tr3LNjYoH6Nt6yez46HuOXxnCVsv62nRXqU"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Welcoming Section (HeaderImage) -->
+<section class="container mx-auto px-4 py-12">
+<div class="@container">
+<div class="min-h-[320px] bg-cover bg-center flex flex-col justify-end overflow-hidden rounded-lg" data-alt="A smiling doctor with a stethoscope around her neck looking warmly at a young family" style="background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuCIiIp50aMuUq4I61Oi7t9VVmWhvatU0m5hDAA3gjFk5pDTKTC31_uCTRwi3qGM6y7LniznF7wQPpQOH2jGp_6bx0Wa4DnfirqJU4FdwhXLH1Kb7fw1TusDzjXAVo7aAF9Z4ETckuQP_5yQsVZJMwUnokybCTqdwnIMGqjNAWJcQujakFT7INwkQqNF_gqT453Og1nTqqxec31gW9l2Q9Dh53xzfbAAbSUhh40HIvJUMCXyxaYNy6LGqxli1b6VJrINGcAll_klGKs');">
+<div class="flex p-8 sm:p-12">
+<p class="max-w-2xl text-white text-3xl font-bold leading-tight sm:text-4xl">Your health deserves convenience, trust, and personalized care.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Feature Section (TextGrid) -->
+<section class="container mx-auto px-4 py-16 sm:py-24">
+<div class="flex flex-col gap-10">
+<h2 class="text-center font-heading text-4xl font-bold text-text-dark">Everything You Need in One Healthcare Platform</h2>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-8">
+<div class="flex flex-1 transform flex-col gap-4 rounded-lg border border-border-light bg-card-light p-8 text-center shadow-soft transition-all hover:-translate-y-2 hover:border-primary/50 hover:shadow-lg">
+<div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">pill</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-xl font-bold text-text-dark">Order Medicines Online</h3>
+<p class="text-text-soft">Get your prescriptions delivered to your doorstep quickly and safely.</p>
+</div>
+</div>
+<div class="flex flex-1 transform flex-col gap-4 rounded-lg border border-border-light bg-card-light p-8 text-center shadow-soft transition-all hover:-translate-y-2 hover:border-primary/50 hover:shadow-lg">
+<div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">calendar_month</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-xl font-bold text-text-dark">Book Appointment With Doctors</h3>
+<p class="text-text-soft">Find and schedule consultations with specialists in just a few clicks.</p>
+</div>
+</div>
+<div class="flex flex-1 transform flex-col gap-4 rounded-lg border border-border-light bg-card-light p-8 text-center shadow-soft transition-all hover:-translate-y-2 hover:border-primary/50 hover:shadow-lg">
+<div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">bed</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-xl font-bold text-text-dark">Check Hospital Bed Availability</h3>
+<p class="text-text-soft">Real-time updates on available beds in hospitals near you.</p>
+</div>
+</div>
+<div class="flex flex-1 transform flex-col gap-4 rounded-lg border border-border-light bg-card-light p-8 text-center shadow-soft transition-all hover:-translate-y-2 hover:border-primary/50 hover:shadow-lg">
+<div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">folder_shared</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-xl font-bold text-text-dark">Store &amp; Manage Health Records</h3>
+<p class="text-text-soft">Securely access and manage all your medical history in one place.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="bg-white py-16 sm:py-24">
+<div class="container mx-auto px-4">
+<div class="flex flex-col items-center gap-10">
+<h2 class="text-center font-heading text-4xl font-bold text-text-dark">Trusted by Patients and Families Everywhere</h2>
+<div class="grid w-full grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+<div class="flex flex-col gap-4 rounded-lg border border-border-light bg-background-light p-8">
+<div class="flex items-center gap-4">
+<img class="h-12 w-12 rounded-full object-cover" data-alt="Avatar of a smiling man with short brown hair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHQCN9mgQvG_AFM3jPEtl5IquyUCSNNoQKV4HJSQN6AsEBiB1bQea6VU_7NBi7G2xlJtkDyW5Rfhc43Z8xNu-Xbr7mbNy_aZ-irr-oKIG4zShxUW9P42hz-Pi3gqMh2749UQqSMZkAjfb_e4C6ntKGcyAr0h2BNkHj49XZ2XIxB9h4c7XcX4j1AWeQm5MM-UJIj7a7KKJh7aeTCKZhPEwlcQLxoTm2xKuq7AKkp1MQjEuvrOEgEE9v7NcPUIr-KHdYH9OJxZhMfgc"/>
+<div class="flex flex-col">
+<h4 class="font-bold text-text-dark">John Doe</h4>
+<p class="text-sm text-text-soft">New York, USA</p>
+</div>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-lg text-[#FFC107]">star</span>
+<span class="material-symbols-outlined text-lg text-[#FFC107]">star</span>
+<span class="material-symbols-outlined text-lg text-[#FFC107]">star</span>
+<span class="material-symbols-outlined text-lg text-[#FFC107]">star</span>
+<span class="material-symbols-outlined text-lg text-[#FFC107]">star</span>
+</div>
+<p class="text-text-soft">"Booking an appointment has never been easier. The platform is intuitive and saved me so much time. Highly recommend!"</p>
+</div>
+<div class="flex flex-col gap-4 rounded-lg border border-border-light bg-background-light p-8">
+<div class="flex items-center gap-4">
+<img class="h-12 w-12 rounded-full object-cover" data-alt="Avatar of a smiling woman with blonde hair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtyQmIZzGYfiaFyRSLWiBsOp3Tu_yMtVea5WG6YHkrzmjFNwadmR5aO2idnfbaXg6l2Yt7NRmCxl8oI2AY05xthZmVjjGZFgpssqHAFY6em5oyq8XapF-yHTiyQ5jk-4FSYKSyanx6HNpukvFFWC4DE6TZFHVP2wpvrmpLXnkdCbTdHeujBDXWwtdRyNvwxjYbwUwKAEouM7yubg1uZ9ejdifcdB38naumdZwCjbQ8ww8xMSZD7ZhLzokTvxF81KrsHW_l1tKtBe8"/>
+<div class="flex flex-col">
+<h4 class="font-bold text-text-dark">Jane Smith</h4>
+<p class="text-sm text-text-soft">London, UK</p>
+</div>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-lg text-[#FFC107]">star</span>
+<span class="material-symbols-outlined text-lg text-[#FFC107]">star</span>
+<span class="material-symbols-outlined text-lg text-[#FFC107]">star</span>
+<span class="material-symbols-outlined text-lg text-[#FFC107]">star</span>
+<span class="material-symbols-outlined text-lg text-[#FFC107]">star</span>
+</div>
+<p class="text-text-soft">"I can manage my whole family's health records in one place. It's secure, organized, and incredibly convenient."</p>
+</div>
+<div class="flex flex-col gap-4 rounded-lg border border-border-light bg-background-light p-8">
+<div class="flex items-center gap-4">
+<img class="h-12 w-12 rounded-full object-cover" data-alt="Avatar of a smiling man with a beard" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUkF1qiwzuG6a3HJp8jymYwEnVAvHgYCZQ29fNV51Vg6wReg6lnR1sDQHt1tBI_3FDWKh79nG7IXS0odgVWbqmsCvgyFYIu5-RnNEtKQI65ek0X3o_9By60kcBEQfeULvdUg1_ygQgalEbKOHXdksZ13-OzYZDFT9roSPBqgH48TbxAiWszs0rT0IHnhu2L63HlgGGaviYfko9kQznt4LyIdJ4UJA9j7GnMl6KM7sCdCBtNhnzjgLXPVTDww8xv3k7a83ILpv-1VM"/>
+<div class="flex flex-col">
+<h4 class="font-bold text-text-dark">Samuel Lee</h4>
+<p class="text-sm text-text-soft">Singapore</p>
+</div>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-lg text-[#FFC107]">star</span>
+<span class="material-symbols-outlined text-lg text-[#FFC107]">star</span>
+<span class="material-symbols-outlined text-lg text-[#FFC107]">star</span>
+<span class="material-symbols-outlined text-lg text-[#FFC107]">star</span>
+<span class="material-symbols-outlined text-lg text-border-light">star</span>
+</div>
+<p class="text-text-soft">"The medicine delivery service is a lifesaver. Fast, reliable, and always on time. The app is fantastic."</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-white">
+<div class="container mx-auto px-4 py-16">
+<div class="grid grid-cols-1 gap-12 text-center md:grid-cols-4 md:text-left">
+<div class="flex flex-col items-center gap-4 md:items-start">
+<h3 class="font-heading text-2xl font-bold">Medicare</h3>
+<p class="text-white/80">Your trusted partner in digital healthcare, available anytime, anywhere.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold">Contact Info</h4>
+<ul class="space-y-2 text-sm text-white/80">
+<li>123 Health St, Wellness City, 90210</li>
+<li>(123) 456-7890</li>
+<li>contact@medicare.com</li>
+</ul>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold">Quick Links</h4>
+<ul class="space-y-2 text-sm text-white/80">
+<li><a class="hover:underline" href="#">Home</a></li>
+<li><a class="hover:underline" href="#">Features</a></li>
+<li><a class="hover:underline" href="#">Doctors</a></li>
+<li><a class="hover:underline" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold">Follow Us</h4>
+<div class="flex justify-center gap-4 md:justify-start">
+<a class="text-white/80 hover:text-white" href="#">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+</a>
+<a class="text-white/80 hover:text-white" href="#">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M22 4s-.7 2.1-2 3.4c1.6 1.4 2.8 3.2 3 5.2-1.4 1.4-3.2 2.2-5.2 2.6-.4 4.4-4.2 8-8.8 8.8-2 .4-3.8-1-5.2-2.6.8.2 1.6.2 2.4.2 2.4 0 4.6-.8 6.4-2.2-2.2-.2-4-1.6-4.6-3.8.4.2.8.2 1.2.2 2.4 0 4.6-2 4.6-4.6-.8.4-1.6.6-2.4.6C8.8 8.2 7 6.4 7.4 4c2.2 2.6 5.4 4.2 9 4.4z"></path></svg>
+</a>
+<a class="text-white/80 hover:text-white" href="#">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect height="12" width="4" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

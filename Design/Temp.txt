@@ -1,0 +1,46 @@
+Medicare.......?
+
+Website Flow And Design.
+
+Page1> Landing Page
+
+A. Navbar (Medicare Logo, Home,Features,Pharmacy,Doctors, About Us,Contact btns SignIn Btn, Get Started)
+B. Hero Section ( Welcoming Msg || Featuring Img + GetStarted Download btns).
+C. Featuring ( Order Medicines Online, Book Appointment with Doctors, Store & Manage Health Records, Check Hospital Bed Availability )
+D. Banner
+E. Feedbacks Section
+F. Our Vision Section
+F. Footer
+
+Page2> SignUp Form 
+
+A. Navbar (Medicare Logo, Home,Features,Pharmacy,Doctors, About Us,Contact btns SignIn Btn, Get Started)
+B. Hero Section (Roll based Img+ Rool based SignUp Page)(Petients + Pharmacies + Doctors + Hospitals);
+C. FeedBack Section
+D. Our Vision Section
+E. Footer 
+
+Page3> Petients Dashboard
+A. Navbar (Medicare Logo, Home,Features,Pharmacy,Doctors, About Us,Contact btns, LogOut Btn)
+-------------------------------------------------------------------------------------------------
+Sidebar 	 | Welcome Msg Name
+		 | How are You Feeling msg
+		 |
+{~PFP		 | Health Vitals
+Petient Name	 | [BP, Temperature, Heart Rate, Oxygen Level, Blood Glucose, Weight, Age]
+Petient Id.} 	 |
+		 | >Prescription Records.
+~Dashboard 	 | Current treatment 
+~Order Medicines | Previous Treatment
+~Book Appointment| 
+		 | >Blood Reports
+~Nearby Hospitals| Last Blood report
+ & Pharmacies    | Previous Blood reports
+		 | 
+~Payments Records| >Disease Reports
+		 | Previous
+		 | 
+ ~Settigs	 | >Mediciens Reports
+		 | .
+		 | .
+-------------------------------------------------------------------------------------------------
